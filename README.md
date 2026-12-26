@@ -8,6 +8,16 @@ the earbuds connected, disconnected or changed charge, and only if a widget, ale
 
 Tested with simulated earbuds on simulated Android 10, 15 and 17. **Not yet confirmed on real earbuds.**
 
+| Listen | Sound | Device | Light, in your phone's colours |
+|---|---|---|---|
+| <img src="docs/listen.png" width="200" alt="Listen tab: battery, volume and noise control"> | <img src="docs/sound.png" width="200" alt="Sound tab: a ten-band equaliser you drag"> | <img src="docs/device.png" width="200" alt="Device tab: theme, find my earbuds, alerts"> | <img src="docs/light.png" width="200" alt="Listen tab in the light theme"> |
+
+The home screen widget:
+
+<img src="docs/widget.png" width="360" alt="Widget with left, right and case battery and a noise control button">
+
+These pictures come from the simulated tests.
+
 Not made, approved or supported by ROSESELSA. ROSESELSA, ROSE Technics, ROSELINK and Ceramics Ultra belong
 to their owners and are named here only to say what the app works with. Use it at your own risk.
 
