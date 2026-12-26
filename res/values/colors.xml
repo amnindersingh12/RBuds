@@ -1,0 +1,14 @@
+<!-- Porcelain and rose. The night file uses true black, which keeps OLED pixels off. -->
+<resources>
+    <color name="ground">#F1EFF3</color>
+    <color name="card">#FFFFFF</color>
+    <color name="well">#F1EFF3</color>
+    <color name="track">#DDD8E1</color>
+    <color name="ink">#1D1820</color>
+    <color name="soft">#6A6170</color>
+    <color name="accent">#B4536A</color>
+    <color name="on_accent">#FFFFFF</color>
+    <color name="good">#23796A</color>
+    <color name="low">#B3401F</color>
+    <bool name="day">true</bool>
+</resources>

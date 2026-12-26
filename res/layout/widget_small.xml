@@ -1,0 +1,10 @@
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android" android:id="@+id/root" android:layout_width="match_parent" android:layout_height="match_parent" android:orientation="horizontal" android:gravity="center" android:padding="7dp" android:background="@drawable/widget_card" >
+    <FrameLayout android:layout_width="50dp" android:layout_height="50dp" android:layout_marginStart="3dp" android:layout_marginEnd="3dp">
+        <ProgressBar android:id="@+id/ring0" style="@style/WidgetRing" android:progress="82"/>
+        <TextView android:id="@+id/num0" style="@style/WidgetNumber" android:text="82"/>
+    </FrameLayout>
+    <FrameLayout android:layout_width="50dp" android:layout_height="50dp" android:layout_marginStart="3dp" android:layout_marginEnd="3dp">
+        <ProgressBar android:id="@+id/ring1" style="@style/WidgetRing" android:progress="79"/>
+        <TextView android:id="@+id/num1" style="@style/WidgetNumber" android:text="79"/>
+    </FrameLayout>
+</LinearLayout>

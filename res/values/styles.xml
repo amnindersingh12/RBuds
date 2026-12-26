@@ -1,0 +1,38 @@
+<resources>
+    <style name="App" parent="@android:style/Theme.DeviceDefault.DayNight">
+        <item name="android:windowNoTitle">true</item>
+        <item name="android:windowActionBar">false</item>
+        <item name="android:colorAccent">@color/accent</item>
+        <item name="android:windowBackground">@color/ground</item>
+        <item name="android:statusBarColor">@color/ground</item>
+        <item name="android:navigationBarColor">@color/ground</item>
+        <item name="android:windowLightStatusBar">@bool/day</item>
+        <item name="android:windowLightNavigationBar">@bool/day</item>
+    </style>
+    <style name="Black" parent="@android:style/Theme.DeviceDefault">
+        <item name="android:windowNoTitle">true</item>
+        <item name="android:windowActionBar">false</item>
+        <item name="android:colorAccent">@color/black_accent</item>
+        <item name="android:windowBackground">@color/black_ground</item>
+        <item name="android:statusBarColor">@color/black_ground</item>
+        <item name="android:navigationBarColor">@color/black_ground</item>
+        <item name="android:windowLightStatusBar">false</item>
+        <item name="android:windowLightNavigationBar">false</item>
+    </style>
+    <style name="WidgetRing" parent="@android:style/Widget.ProgressBar.Horizontal">
+        <item name="android:layout_width">match_parent</item>
+        <item name="android:layout_height">match_parent</item>
+        <item name="android:max">100</item>
+        <item name="android:progressDrawable">@drawable/ring</item>
+    </style>
+    <style name="WidgetNumber">
+        <item name="android:layout_width">match_parent</item>
+        <item name="android:layout_height">wrap_content</item>
+        <item name="android:layout_gravity">center</item>
+        <item name="android:gravity">center</item>
+        <item name="android:textColor">@color/ink</item>
+        <item name="android:textSize">13sp</item>
+        <item name="android:lineSpacingMultiplier">0.9</item>
+        <item name="android:includeFontPadding">false</item>
+    </style>
+</resources>

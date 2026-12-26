@@ -1,0 +1,14 @@
+# Signing keys and secrets must never be committed.
+*.keystore
+*.jks
+*.p12
+*.pfx
+*.pem
+*.key
+.env
+*.properties
+
+# Build output
+out/
+*.apk
+*.idsig

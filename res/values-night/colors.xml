@@ -1,0 +1,13 @@
+<resources>
+    <color name="ground">#000000</color>
+    <color name="card">#17141A</color>
+    <color name="well">#27222B</color>
+    <color name="track">#3A333F</color>
+    <color name="ink">#F4EEF3</color>
+    <color name="soft">#A89EAC</color>
+    <color name="accent">#EC93A7</color>
+    <color name="on_accent">#33101B</color>
+    <color name="good">#83D3BF</color>
+    <color name="low">#FF9A78</color>
+    <bool name="day">false</bool>
+</resources>

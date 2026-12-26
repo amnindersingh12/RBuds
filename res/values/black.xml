@@ -1,0 +1,13 @@
+<!-- AMOLED look: pure black at any time of day. Android 12 and later swap in the phone's accent. -->
+<resources>
+    <color name="black_ground">#000000</color>
+    <color name="black_card">#000000</color>
+    <color name="black_well">#1B1B1D</color>
+    <color name="black_track">#37373A</color>
+    <color name="black_ink">#F2F2F4</color>
+    <color name="black_soft">#A9A9AF</color>
+    <color name="black_accent">#EC93A7</color>
+    <color name="black_on_accent">#33101B</color>
+    <color name="black_good">#83D3BF</color>
+    <color name="black_low">#FF9A78</color>
+</resources>

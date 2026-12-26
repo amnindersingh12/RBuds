@@ -1,0 +1,4 @@
+<resources>
+    <!-- The app's name, everywhere it shows in the app. The README title is the only other place. -->
+    <string name="app_name">RBuds</string>
+</resources>

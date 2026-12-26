@@ -1,0 +1,5 @@
+<adaptive-icon xmlns:android="http://schemas.android.com/apk/res/android">
+    <background><shape><gradient android:startColor="#D7738B" android:endColor="#8E3650" android:angle="315"/></shape></background>
+    <foreground><inset android:drawable="@drawable/tile" android:inset="29%"/></foreground>
+    <monochrome><inset android:drawable="@drawable/tile" android:inset="29%"/></monochrome>
+</adaptive-icon>

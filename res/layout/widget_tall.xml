@@ -1,0 +1,16 @@
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android" android:id="@+id/root" android:layout_width="match_parent" android:layout_height="match_parent" android:orientation="vertical" android:gravity="center" android:padding="7dp" android:background="@drawable/widget_card" >
+    <LinearLayout android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginBottom="8dp">
+    <FrameLayout android:layout_width="50dp" android:layout_height="50dp" android:layout_marginStart="3dp" android:layout_marginEnd="3dp">
+        <ProgressBar android:id="@+id/ring0" style="@style/WidgetRing" android:progress="82"/>
+        <TextView android:id="@+id/num0" style="@style/WidgetNumber" android:text="82"/>
+    </FrameLayout>
+    <FrameLayout android:layout_width="50dp" android:layout_height="50dp" android:layout_marginStart="3dp" android:layout_marginEnd="3dp">
+        <ProgressBar android:id="@+id/ring1" style="@style/WidgetRing" android:progress="79"/>
+        <TextView android:id="@+id/num1" style="@style/WidgetNumber" android:text="79"/>
+    </FrameLayout>
+    </LinearLayout>
+    <LinearLayout android:id="@+id/noise" android:layout_width="match_parent" android:layout_height="50dp"  android:layout_marginStart="5dp" android:layout_marginEnd="3dp" android:background="@drawable/widget_button" android:gravity="center" android:paddingStart="6dp" android:paddingEnd="6dp">
+        <ImageView android:id="@+id/icon" android:layout_width="22dp" android:layout_height="22dp" android:layout_marginEnd="8dp" android:src="@drawable/anc" android:tint="@color/ink" android:contentDescription="@null"/>
+        <TextView android:id="@+id/mode" android:layout_width="wrap_content" android:layout_height="wrap_content" android:maxLines="2" android:textColor="@color/ink" android:textSize="14sp" android:fontFamily="sans-serif-medium" android:text="ANC"/>
+    </LinearLayout>
+</LinearLayout>
